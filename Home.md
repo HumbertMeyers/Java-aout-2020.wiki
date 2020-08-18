@@ -38,3 +38,8 @@ Le menu est assez simple, on le parcours en entrant le chiffre devant l'option q
 
 ## GUI
 Le menu en GUI est relativement simple aussi, l'option de configuration client est désactivée au départ pour obliger l'utilisateur à configurer le DHCP en premier.
+
+
+<img src="https://github.com/HumbertMeyers/Java-aout-2020/blob/master/captures/Java01.JPG" width="500" alt="Menu Principal">
+<img src="https://github.com/HumbertMeyers/Java-aout-2020/blob/master/captures/Java02.JPG" width="500" alt="Configuration DHCP">
+<img src="https://github.com/HumbertMeyers/Java-aout-2020/blob/master/captures/Java03.JPG" width="500" alt="Configuration Clients">
