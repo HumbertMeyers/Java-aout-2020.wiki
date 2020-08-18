@@ -28,8 +28,13 @@ Après avoir correctement configurer un DHCP, la page de configuration d'interac
 
 # Collection
 
-//TODO
+Comme collection, j'ai utilisé un ArrayList pour garder en mémoire les adresses IP déja utilisées.
+
+À chaque requête d'un client pour recevoir une adresse IP, il est vérifié que l'adresse qu'on lui donne n'existe pas et ensuite on enregistre dans la liste.
 
 # Interfaces Utilisateur
+## CLI
+Le menu est assez simple, on le parcours en entrant le chiffre devant l'option que l'on veut sélectionner et lorsqu'il y a une demande en console, il suffit d'y répondre correctement.
 
-//TODO
+## GUI
+Le menu en GUI est relativement simple aussi, l'option de configuration client est désactivée au départ pour obliger l'utilisateur à configurer le DHCP en premier.
