@@ -6,7 +6,7 @@ Après avoir correctement configurer un DHCP, la page de configuration d'interac
 
 # Cahier des charges
 
-* Enregistrements des informations du DHCP (Routeur, DNS, masque de sous réseau)
+* Enregistrements des informations du DHCP (Routeur, DNS, masque de sous réseau) ✔️
 * Collection (ArrayList) d'adresses IP ✔️
 * Structure MVC ✔️
 * Simulateur du DHCP ️️✔️
