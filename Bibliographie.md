@@ -1,0 +1,2 @@
+[notifty MVC](https://stackoverflow.com/questions/1246093/best-way-to-notify-observers-in-mvc)
+[OpenClassrooms Java MVC](https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/25552-structurez-mieux-votre-code-avec-le-pattern-mvc)
