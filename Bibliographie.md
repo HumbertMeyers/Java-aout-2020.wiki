@@ -1,2 +1,5 @@
 * [notifty MVC](https://stackoverflow.com/questions/1246093/best-way-to-notify-observers-in-mvc)
 * [OpenClassrooms Java MVC](https://openclassrooms.com/fr/courses/26832-apprenez-a-programmer-en-java/25552-structurez-mieux-votre-code-avec-le-pattern-mvc)
+* [Documentation sur le scanner](https://docs.oracle.com/javase/7/docs/api/java/util/Scanner.html)
+* [Documentation MVC #1](https://www.oracle.com/technical-resources/articles/javase/mvc.html)
+* [Documentation MVC #2](https://baptiste-wicht.developpez.com/tutoriels/conception/mvc/)
