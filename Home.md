@@ -16,15 +16,14 @@ Après avoir correctement configurer un DHCP, la page de configuration d'interac
 
 # Diagramme UML
 
-//TODO
+![UML](https://github.com/HumbertMeyers/Java-aout-2020/blob/master/captures/uml_aout.jpg)
 
 # Orienté Objet
 
-//TODO
 
 # MVC
 
-![UML](https://github.com/HumbertMeyers/Java-aout-2020/blob/master/captures/uml_aout.jpg)
+
 
 # Collection
 
