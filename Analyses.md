@@ -8,4 +8,6 @@ Lors de ce projet, j'ai pu me familiariser avec le concept du MVC, qui m'était 
 
 # Points forts et améliorations
 
-Dans les points forts, je dirais que mon application est facile d'utilisation car il n'y a pas beaucoup d'option disponible à l'utilisateur. Lorsqu'il se passe quelque chose d'invisible à l'écran, une popup informative nous le dit. Une amélioration qui serait bien, c'est la mise en place d'un ServerSocket pour simuler entièrement le principe du DHCP.
+Dans les points forts, je dirais que mon application est facile d'utilisation car il n'y a pas beaucoup d'option disponible à l'utilisateur. Lorsqu'il se passe quelque chose d'invisible à l'écran, une popup informative nous le dit. 
+
+Une amélioration qui serait bien, c'est la mise en place d'un ServerSocket pour simuler entièrement le principe du DHCP. De plus, je n'ai pas prévu tout les cas possibles et imaginables ce qui aurait pu me prendre beaucoup de temps.
