@@ -1,6 +1,7 @@
 # Analyse sur le résultat obtenu
 
 Je suis plutôt content de ce que j'ai pu produire car j'ai pu remplir beaucoup de points du cahier des charges. J'avais prévu initialement de faire un ServerSocket mais par manque de rigueur dans mon travail, je n'ai pas eu la possibilité de le mettre en place.
+J'ai favoriser le bon fonctionnement de l'application par rapport à la richesse des fonctionnalités et je suis satisfait de mon choix. Si j'avais voulu mettre plus de fonctionnalités, mon application aurait surement été, soit plus brouillon, soit parsemée de bugs
 
 # Conclusion des apprentissages
 
