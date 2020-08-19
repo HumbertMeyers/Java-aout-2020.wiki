@@ -10,9 +10,7 @@ Après avoir correctement configurer un DHCP, la page de configuration d'interac
 * Collection (ArrayList) d'adresses IP ✔️
 * Structure MVC ✔️
 * Simulateur du DHCP ️️✔️
-* Connection Socket entre programme client et l'ISP 
-* Interface console 
-* Interface Graphique
+* Interface Graphique ✔️
 
 # Diagramme UML
 
