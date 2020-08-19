@@ -11,6 +11,8 @@ Après avoir correctement configurer un DHCP, la page de configuration d'interac
 * Structure MVC ✔️
 * Simulateur du DHCP ️️✔️
 * Interface Graphique ✔️
+* Tests Unitaires (En cours)
+* Utilisations du ServerSocket
 
 # Diagramme UML
 
